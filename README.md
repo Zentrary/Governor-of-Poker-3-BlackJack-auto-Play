@@ -2,7 +2,7 @@
 
 *I couldn't find the file 'Program.png'. I've added a placeholder below. Please provide the correct image name, and I will add it.*
 
-![Program GUI](<REPLACE_WITH_IMAGE_PATH>)
+![Program GUI](<image/Program.png>)
 
 A bot designed to automate playing Blackjack based on a predefined strategy. It reads the screen to identify cards and game states, and then simulates mouse clicks to perform actions.
 
@@ -53,7 +53,7 @@ The user interface allows you to configure the following options:
 
 *ผมหาไฟล์ชื่อ 'Program.png' ไม่เจอ จึงได้ใส่ข้อความตัวยึดตำแหน่งไว้ด้านล่าง หากคุณมีชื่อไฟล์ที่ถูกต้อง กรุณาแจ้งให้ทราบเพื่อที่จะได้เพิ่มเข้าไปในนี้ครับ*
 
-![Program GUI](<REPLACE_WITH_IMAGE_PATH>)
+![Program GUI](<image/Program.png>)
 
 บอทที่ออกแบบมาเพื่อเล่นเกมแบล็คแจ็คโดยอัตโนมัติตามกลยุทธ์ที่กำหนดไว้ โปรแกรมจะทำการอ่านหน้าจอเพื่อระบุไพ่และสถานะของเกม จากนั้นจะจำลองการคลิกเมาส์เพื่อดำเนินการต่างๆ
 

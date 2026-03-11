@@ -1,0 +1,8 @@
+{
+    "bet_amount": "1k",
+    "game_rounds": "100",
+    "target_profit": "100",
+    "loss_limit": "50",
+    "use_martingale": 1,
+    "hotkey": "f1"
+}

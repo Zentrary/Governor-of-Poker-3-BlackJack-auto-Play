@@ -1,0 +1,9 @@
+customtkinter
+keyboard
+PyAutoGUI
+opencv-python
+numpy
+Pillow
+darkdetect
+packaging
+pyscreeze
